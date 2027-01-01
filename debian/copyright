@@ -35,6 +35,14 @@ Comment:
  bell.wav from https://freesound.org/people/Adam_N/sounds/164218/
  dialog-information.oga from https://archive.org/details/slack_sfx/complete_quest_requirement.mp3
 
+License: CC-BY-4.0
+ On Debian systems, the complete text of the Creative Commons Attribution 4.0
+ International Public License can be found in "/usr/share/common-licenses/CC-BY-4.0".
+
+License: CC-BY-SA-4.0
+ On Debian systems, the complete text of the Creative Commons Attribution-ShareAlike 4.0
+ International Public License can be found in "/usr/share/common-licenses/CC-BY-SA-4.0".
+
 License: PixabayContentLicense
  Pixabay sounds are free to use, modify, and redistribute subject to the Pixabay license: https://pixabay.com/service/license-summary/
 
